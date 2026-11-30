@@ -58,6 +58,14 @@ _Committed 2026-11-30, before any pair-finding or backtest code existed. Changin
 - **Period:** formations from Jan 2017 through Oct 2026; daily bars from 2016.
 - **Known bias:** survivorship. Today's listings are used throughout, so companies that later delisted are missing. That flatters results, so treat a marginal pass with suspicion.
 
+### Amendment 1 (2026-11-30, before any pair-finding or backtest code was written or run)
+- **The problem:** the distance shortlist would be filled by untradeable near-duplicates: funds tracking the same index (SPY/IVV/VOO), share classes (GOOG/GOOGL), and flat cash-like ETFs. Their gap is smaller than costs, so the cost filter would then remove almost everything. That fails the test for a reason unrelated to the idea.
+- **Change to step 1 of formation:**
+  - drop securities whose formation-window annualized volatility is below 5%;
+  - rank by distance only among pairs whose normalized-difference standard deviation is at least 4× the round-trip cost.
+- **Defined term:** round-trip cost = 4 × 5 bps = 0.002 in log terms (two legs, in and out). This applies wherever "4× the round-trip cost" appears above.
+- Nothing else changes.
+
 ## Pass bar (all must hold, out-of-sample, after costs)
 | Metric | Bar |
 |---|---|
