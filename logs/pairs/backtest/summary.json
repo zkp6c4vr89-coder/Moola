@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "total_return": -0.06231513245857434,
+    "cagr": -0.00652575446290804,
+    "sharpe": -0.765750306706532,
+    "max_drawdown": 0.06624892572841001,
+    "profit_factor": 0.6302717684722116,
+    "round_trips": 271,
+    "win_rate": 0.3726937269372694,
+    "beta": 0.0009508445926923988
+  },
+  "pass_bar": {
+    "profit factor > 1.2": false,
+    "Sharpe > 0.8": false,
+    "max drawdown < 15%": true,
+    "round trips >= 60": true,
+    "|beta to SPY| < 0.2": true
+  },
+  "passed": false
+}

@@ -84,3 +84,34 @@ _Committed 2026-11-30, before any pair-finding or backtest code existed. Changin
 | 1 | Universe and data, pair selection, z-score strategy, walk-forward backtest, tests | **Passes the bar above, or stop** |
 | 2 | Execution (both legs; shortability check before entry; if one leg fails or partly fills, close the other at once), its own `risk.py` (15% drawdown kill switch, 3-errors stop, `LIVE` lock), logs, report | 1 week of clean dry runs |
 | 3 | Paper trading, started by the Cloudflare Worker (one new cron) | 20 trading days, then a first review |
+
+## Result (2026-11-30): FAIL, stopped at the phase 1 gate
+This was the one pre-registered run (commit `aaefc92`, method fixed beforehand). Universe: 4,942 symbols; formations Jan 2017 to Oct 2026, out-of-sample.
+
+| metric | result | bar | |
+|---|---|---|---|
+| Profit factor | 0.63 | > 1.2 | ✗ |
+| Sharpe | −0.77 | > 0.8 | ✗ |
+| Max drawdown | 6.6% | < 15% | ✓ |
+| Round trips | 271 | ≥ 60 | ✓ |
+| Beta to SPY | 0.001 | \|β\| < 0.2 | ✓ |
+
+Total return was −6.2% (−0.65%/yr). Win rate was 37%.
+
+**Diagnosis.** These are analysis results. Nothing was tuned or re-run.
+
+| Exit reason | Trades | Total P&L | Avg P&L | Win rate | Avg hold |
+|---|---|---|---|---|---|
+| stop | 160 | −$9,880 | −$62 | 26% | 2 days |
+| dropped | 65 | −$2,060 | −$32 | | |
+| revert | 23 | +$5,411 | +$235 | 100% | |
+| time | 23 | +$299 | | | |
+
+- **Before costs** it was about −$3 a trade, so this is no edge, not a cost problem.
+- **The equilibrium drifts.** In the month after formation, a spread's own volatility is lower than in the formation year (median 0.73×). But 21% of pairs drift 3.5+ formation standard deviations away from the formation mean within that month, against about 1–2% if the relationship were stable. In-sample "cointegration" across a data-mined universe doesn't hold its level out of sample.
+- **Selection was sparse:** 70 of about 118 months produced no pair that passed the FDR and filters (3.6 pairs a month on average).
+- **No bug was found:** the signs, sizing, fills and fees behave as designed (all 23 reversions were profitable; 9 unit tests pass).
+
+**Decision.** Stop, as pre-registered. No phase 2, no live bot, no tuning of this method.
+
+**If revisited, it must be a new pre-registered plan, not a tweak.** The obvious candidate is a spread whose mean adapts over time (a rolling or Kalman-filtered hedge ratio and mean), possibly on economically linked pairs only. Treat it as a fresh hypothesis with a low prior: this run is evidence that the market-wide version has no edge after 2017.
