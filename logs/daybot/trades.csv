@@ -1,0 +1,2 @@
+date,symbol,entry_time,entry_price,exit_time,exit_price,qty,pnl,exit_reason,est_fees,pnl_after_fees
+2026-11-30,AAPL,2026-11-30T11:55:11-05:00,352.684,2026-11-30T12:45:11-05:00,353.742,0.007060144,0.0075,handoff,0.02,-0.0125

@@ -3,3 +3,5 @@
 2026-11-30 11:50:10,732 ET INFO order skip AAPL: None spread 11.4 bps > 10
 2026-11-30 11:55:11,118 ET INFO order entry AAPL: filled dev -0.97%, rsi 25, r/r 3.2
 2026-11-30 12:45:11,330 ET INFO order handoff AAPL: filled flatten
+2026-11-30 12:45:50,826 ET INFO session afternoon running until 16:00:00 (base unit $10, dry run False)
+2026-11-30 16:00:10,184 ET INFO end of day: P&L $0.0100 raw, $-0.0100 after est. fees, 1 round trips
