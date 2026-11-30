@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main at job start, not the commit when the Worker triggered it
 
       - uses: actions/setup-python@v5
         with:

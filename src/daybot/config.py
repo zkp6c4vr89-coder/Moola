@@ -34,7 +34,7 @@ FLATTEN_BEFORE_CLOSE_MINUTES = 10
 HANDOFF = time(12, 45)              # GitHub: morning job ends (flat), afternoon job starts
 LOOP_SECONDS = 60
 LOOP_OFFSET_SECONDS = 10            # run at hh:mm:10 so the previous minute's bar exists
-SIGNAL_MAX_AGE_SECONDS = 90         # only act on a 5-min bar that just completed
+SIGNAL_MAX_AGE_SECONDS = 55         # act on a 5-min bar only in the first loop after it completes
 
 # --- Safety --------------------------------------------------------------------
 KILL_DRAWDOWN = 0.30                # from peak, for both the account and the bot's own balance

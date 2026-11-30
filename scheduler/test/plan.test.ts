@@ -34,6 +34,22 @@ test("Moola's daily run dispatches every day, in both EST and EDT", () => {
 	}
 });
 
-test("a cron the Worker doesn't know dispatches nothing", () => {
+test("a fire at an unrelated time dispatches nothing", () => {
 	assert.equal(fire("0 0 * * *", "2026-11-04T00:00:00Z"), null);
+});
+
+// Regression: Cloudflare's "1-5" meant Sun-Thu, so Nov 2026 ran on Sundays and skipped Fridays.
+test("weekends never start the day-trader, even if a cron fires on them", () => {
+	assert.equal(fire(CRON_DAYBOT_MORNING, "2026-11-29T14:35:00Z"), null); // Sun 09:35 ET
+	assert.equal(fire(CRON_DAYBOT_AFTERNOON, "2026-11-28T17:35:00Z"), null); // Sat 12:35 ET
+});
+
+test("Fridays start the day-trader", () => {
+	assert.equal(session(CRON_DAYBOT_MORNING, "2026-11-27T14:35:00Z"), "morning"); // Fri 09:35 ET
+	assert.equal(session(CRON_DAYBOT_AFTERNOON, "2026-11-27T17:35:00Z"), "afternoon");
+});
+
+test("the decision does not depend on how Cloudflare spells the cron", () => {
+	assert.equal(session("35 13,14 * * 2-6", "2026-11-30T14:35:00Z"), "morning"); // Mon
+	assert.deepEqual(fire("30 21 * * 1-7", "2026-11-29T21:30:00Z")?.workflow, "daily.yml");
 });
