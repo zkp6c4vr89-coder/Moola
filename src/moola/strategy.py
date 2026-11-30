@@ -7,10 +7,11 @@ Contract (do not change):
 decide() must be pure and deterministic: no I/O, no randomness, no clock reads.
 It runs unchanged in the live bot and the backtester.
 
-v1: dual-momentum trend following.
+v2: dual-momentum trend following with a rank buffer (2026-11 review).
   - Score each asset by average return over two lookbacks (~3 and ~6 months).
   - Only hold assets above their long moving average with positive momentum.
-  - Hold the top N, sized by inverse volatility. Anything not held is cash.
+  - Buy only the top N; keep a held asset while it ranks within top N + rank_buffer
+    (stops assets swapping in and out around Nth place). Size by inverse volatility.
   - News sentiment, macro and Fear & Greed are logged but not used yet.
 """
 import numpy as np
@@ -18,7 +19,7 @@ import numpy as np
 from moola.config import is_crypto
 from moola.types import Decision, MarketSnapshot, Portfolio
 
-VERSION = "v1"
+VERSION = "v2"
 
 PARAMS = {
     "stock_momentum_windows": [63, 126],    # trading days
@@ -27,6 +28,7 @@ PARAMS = {
     "crypto_sma": 100,
     "vol_window": 60,
     "top_n": 4,
+    "rank_buffer": 2,        # a held asset is kept down to rank top_n + rank_buffer
 }
 
 
@@ -61,14 +63,16 @@ def decide(snapshot: MarketSnapshot, portfolio: Portfolio) -> Decision:
             eligible[sym] = (momentum, vol)
 
     ranked = sorted(eligible, key=lambda s: eligible[s][0], reverse=True)
-    picks = ranked[: p["top_n"]]
+    keep = [s for s in ranked[: p["top_n"] + p["rank_buffer"]] if portfolio.positions.get(s, 0) > 0][: p["top_n"]]
+    picks = keep + [s for s in ranked[: p["top_n"]] if s not in keep][: p["top_n"] - len(keep)]
     inv_vol = {s: 1 / max(eligible[s][1], 1e-6) for s in picks}
     total = sum(inv_vol.values())
     targets = {s: inv_vol[s] / total for s in picks}
 
     for rank, s in enumerate(ranked, 1):
         if s in targets:
-            rationale[s] = f"in: momentum rank {rank}, weight {targets[s]:.1%}"
+            held = " (held, inside buffer)" if rank > p["top_n"] else ""
+            rationale[s] = f"in: momentum rank {rank}{held}, weight {targets[s]:.1%}"
         else:
             rationale[s] = f"out: momentum rank {rank} > top_n {p['top_n']}"
     return Decision(targets=targets, rationale=rationale, indicators=indicators)
