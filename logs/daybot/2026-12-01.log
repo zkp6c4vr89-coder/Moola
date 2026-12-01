@@ -1,0 +1,4 @@
+2026-12-01 09:36:34,265 ET INFO waiting until 09:45:00
+2026-12-01 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
+2026-12-01 12:10:10,830 ET INFO order skip MSFT: None spread 24.1 bps > 10
+2026-12-01 12:25:10,839 ET INFO order skip MSFT: None spread 12.5 bps > 10

@@ -2,3 +2,5 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-11-30T11:50:10-05:00,skip,AAPL,,,,,,,,spread 11.4 bps > 10,
 2026-11-30T11:55:11-05:00,entry,AAPL,db-entry-AAPL-20261130115510,filled,0.007060144,352.684,2.5,351.59,356.14,"dev -0.97%, rsi 25, r/r 3.2",
 2026-11-30T12:45:11-05:00,handoff,AAPL,db-handoff-AAPL-20261130124510,filled,0.007060144,353.742,,,,flatten,
+2026-12-01T12:10:10-05:00,skip,MSFT,,,,,,,,spread 24.1 bps > 10,
+2026-12-01T12:25:10-05:00,skip,MSFT,,,,,,,,spread 12.5 bps > 10,
