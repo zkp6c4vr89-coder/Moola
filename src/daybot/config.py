@@ -39,7 +39,8 @@ SIGNAL_MAX_AGE_SECONDS = 55         # act on a 5-min bar only in the first loop 
 # --- Safety --------------------------------------------------------------------
 KILL_DRAWDOWN = 0.30                # from peak, for both the account and the bot's own balance
 MAX_CONSECUTIVE_API_ERRORS = 3
-MAX_SPREAD_BPS = 10                 # skip an entry if bid/ask spread is wider
+MAX_SPREAD_BPS = 25                 # skip an entry if bid/ask spread is wider. The free feed only sees
+                                    # IEX quotes, which read wider than the real market (AAPL ~11 vs ~1 bp)
 FILL_TIMEOUT_SECONDS = 20
 
 # --- Backtest cost model ---------------------------------------------------------
