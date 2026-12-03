@@ -1,0 +1,4 @@
+2026-12-03 09:36:32,636 ET INFO waiting until 09:45:00
+2026-12-03 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
+2026-12-03 10:00:12,041 ET INFO order entry AAPL: filled dev -0.44%, rsi 17, r/r 1.1
+2026-12-03 10:07:11,542 ET INFO order tp AAPL: filled trigger price 346.38
