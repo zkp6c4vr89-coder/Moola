@@ -1,23 +1,24 @@
 # Day-trader summary
 
-_Generated 2026-12-03 16:00 ET by `daybot.report`._
+_Generated 2026-12-04 16:00 ET by `daybot.report`._
 
 - **Base unit:** $10 (ladder [10, 25, 50, 100, 250, 500, 1000])
-- **Positive-day streak:** 0/20; level P&L $-0.02
+- **Positive-day streak:** 0/20; level P&L $-0.10
 - **Kill switch:** not triggered
 
 ## Totals (after estimated fees)
 
-- **Total P&L:** $-0.02 over 4 sessions (2 with trades)
-- **Trades:** 2, win rate 0%, avg win $0.000, avg loss $-0.012, profit factor 0.00
-- **Max drawdown:** $-0.02; best day $0.00, worst day $-0.01
+- **Total P&L:** $-0.10 over 5 sessions (3 with trades)
+- **Trades:** 5, win rate 0%, avg win $0.000, avg loss $-0.019, profit factor 0.00
+- **Max drawdown:** $-0.10; best day $0.00, worst day $-0.08
 - **Days stopped at profit ceiling / loss limit:** 0 / 0
-- **Raw paper P&L (no fees):** $0.02; estimated fees $0.04
+- **Raw paper P&L (no fees):** $0.00; estimated fees $0.10
 
 ## Recent days
 
 | date | P&L after fees | raw P&L | % of base | trades | wins | stop | base after | streak | events |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $-0.080 | $-0.020 | -0.80% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-03 | $-0.010 | $0.010 | -0.10% | 1 | 0 | - | $10 | 0 | - |
 | 2026-12-02 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
 | 2026-12-01 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
@@ -27,6 +28,9 @@ _Generated 2026-12-03 16:00 ET by `daybot.report`._
 
 | date | symbol | entry | exit | qty | raw P&L | est. fees | P&L after fees | exit reason |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | MSFT | 448.34 | 447.16 | 0.00555 | $-0.0066 | $0.02 | $-0.0266 | stop |
+| 2026-12-04 | MSFT | 452.47 | 450.86 | 0.00550 | $-0.0089 | $0.02 | $-0.0289 | handoff |
+| 2026-12-04 | AMZN | 252.99 | 253.12 | 0.00984 | $0.0014 | $0.02 | $-0.0186 | handoff |
 | 2026-12-03 | AAPL | 345.14 | 346.40 | 0.00721 | $0.0091 | $0.02 | $-0.0109 | tp |
 | 2026-11-30 | AAPL | 352.68 | 353.74 | 0.00706 | $0.0075 | $0.02 | $-0.0125 | handoff |
 

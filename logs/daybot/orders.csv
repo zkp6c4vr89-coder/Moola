@@ -10,3 +10,4 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-04T10:35:10-05:00,entry,AMZN,db-entry-AMZN-20261204103510,filled,0.009842441,252.986,2.5,251.35,255.62,"dev -1.04%, rsi 27, r/r 1.6",
 2026-12-04T12:45:11-05:00,handoff,AMZN,db-handoff-AMZN-20261204124510,filled,0.009842441,253.124,,,,flatten,
 2026-12-04T12:45:11-05:00,handoff,MSFT,db-handoff-MSFT-20261204124510,filled,0.005503127,450.86,,,,flatten,
+2026-12-04T13:50:10-05:00,entry,MSFT,db-entry-MSFT-20261204135010,filled,0.005553771,448.344,2.5,447.19,453.58,"dev -1.15%, rsi 27, r/r 4.5",

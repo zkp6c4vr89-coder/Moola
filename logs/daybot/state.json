@@ -1,12 +1,12 @@
 {
   "level": 0,
-  "level_pnl": -0.02,
+  "level_pnl": -0.1,
   "streak": 0,
   "account_peak": 25000.01,
   "virtual_peak": 10.009999999998836,
   "killed": null,
   "consecutive_errors": 0,
   "day_stopped": null,
-  "last_eod": "2026-12-03",
+  "last_eod": "2026-12-04",
   "open_trades": {}
 }
