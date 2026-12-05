@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-05",
+  "run_time_utc": "2026-12-05T21:31:04.331793+00:00",
+  "dry_run": false,
+  "strategy_version": "v2",
+  "strategy_params": {
+    "stock_momentum_windows": [
+      63,
+      126
+    ],
+    "crypto_momentum_windows": [
+      90,
+      180
+    ],
+    "stock_sma": 200,
+    "crypto_sma": 100,
+    "vol_window": 60,
+    "top_n": 4,
+    "rank_buffer": 2
+  },
+  "git_sha": "9571cac50181c83a2b4d052095a7a3aaae1f8608",
+  "stock_session": false,
+  "account": {
+    "equity": 97898.36,
+    "cash": 24392.05,
+    "last_equity": 97898.36017605034,
+    "buying_power": 303140.79
+  },
+  "peak_equity": 100925.72,
+  "positions": [
+    {
+      "symbol": "XLE",
+      "qty": 388.144957186,
+      "market_value": 24418.199257,
+      "avg_entry_price": 59.843809,
+      "current_price": 62.91,
+      "unrealized_pl": 1190.126575,
+      "unrealized_plpc": 0.05124
+    },
+    {
+      "symbol": "XLF",
+      "qty": 430.389557321,
+      "market_value": 24295.490511,
+      "avg_entry_price": 55.409921,
+      "current_price": 56.45,
+      "unrealized_pl": 447.639141,
+      "unrealized_plpc": 0.01877
+    },
+    {
+      "symbol": "XLV",
+      "qty": 133.739456299,
+      "market_value": 24792.620409,
+      "avg_entry_price": 185.179284,
+      "current_price": 185.38,
+      "unrealized_pl": 26.843649,
+      "unrealized_plpc": 0.00108
+    }
+  ],
+  "data": {
+    "macro": {
+      "vix": 18.46,
+      "us10y": 5.08,
+      "curve_2s10s": 0.22
+    },
+    "crypto_fear_greed": 9,
+    "news": {
+      "SPY": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "QQQ": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "IWM": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "EFA": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "TLT": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "GLD": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLK": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLE": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLF": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLV": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "BTC/USD": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "ETH/USD": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      }
+    },
+    "last_close": {
+      "EFA": 101.56,
+      "GLD": 346.91,
+      "IWM": 275.8,
+      "QQQ": 654.41,
+      "SPY": 728.08,
+      "TLT": 80.51,
+      "XLE": 62.91,
+      "XLF": 56.45,
+      "XLK": 160.81,
+      "XLV": 185.38,
+      "BTC/USD": 45439.05,
+      "ETH/USD": 1412.8
+    }
+  },
+  "indicators": {
+    "BTC/USD": {
+      "close": 45439.05,
+      "momentum": -0.3566,
+      "sma": 75914.9123,
+      "above_sma": false,
+      "vol": 0.569
+    },
+    "EFA": {
+      "close": 101.56,
+      "momentum": -0.0269,
+      "sma": 102.6148,
+      "above_sma": false,
+      "vol": 0.171
+    },
+    "ETH/USD": {
+      "close": 1412.8,
+      "momentum": -0.2973,
+      "sma": 2292.3188,
+      "above_sma": false,
+      "vol": 0.5976
+    },
+    "GLD": {
+      "close": 346.91,
+      "momentum": -0.1358,
+      "sma": 400.2071,
+      "above_sma": false,
+      "vol": 0.2573
+    },
+    "IWM": {
+      "close": 275.8,
+      "momentum": -0.0409,
+      "sma": 279.1459,
+      "above_sma": false,
+      "vol": 0.2072
+    },
+    "QQQ": {
+      "close": 654.41,
+      "momentum": -0.0793,
+      "sma": 684.3338,
+      "above_sma": false,
+      "vol": 0.321
+    },
+    "SPY": {
+      "close": 728.08,
+      "momentum": -0.0301,
+      "sma": 732.4173,
+      "above_sma": false,
+      "vol": 0.2031
+    },
+    "TLT": {
+      "close": 80.51,
+      "momentum": -0.0197,
+      "sma": 82.079,
+      "above_sma": false,
+      "vol": 0.1157
+    },
+    "XLE": {
+      "close": 62.91,
+      "momentum": 0.0466,
+      "sma": 59.6229,
+      "above_sma": true,
+      "vol": 0.2515
+    },
+    "XLF": {
+      "close": 56.45,
+      "momentum": 0.031,
+      "sma": 53.9507,
+      "above_sma": true,
+      "vol": 0.1746
+    },
+    "XLK": {
+      "close": 160.81,
+      "momentum": -0.1232,
+      "sma": 171.9857,
+      "above_sma": false,
+      "vol": 0.4077
+    },
+    "XLV": {
+      "close": 185.38,
+      "momentum": 0.1534,
+      "sma": 161.2834,
+      "above_sma": true,
+      "vol": 0.1911
+    }
+  },
+  "rationale": {
+    "BTC/USD": "out: below moving average",
+    "EFA": "out: below moving average",
+    "ETH/USD": "out: below moving average",
+    "GLD": "out: below moving average",
+    "IWM": "out: below moving average",
+    "QQQ": "out: below moving average",
+    "SPY": "out: below moving average",
+    "TLT": "out: below moving average",
+    "XLK": "out: below moving average",
+    "XLV": "in: momentum rank 1, weight 35.0%",
+    "XLE": "in: momentum rank 2, weight 26.6%",
+    "XLF": "in: momentum rank 3, weight 38.3%"
+  },
+  "raw_targets": {
+    "XLV": 0.35032100925771387,
+    "XLE": 0.2662208857463382,
+    "XLF": 0.38345810499594807
+  },
+  "final_targets": {
+    "XLV": 0.25,
+    "XLE": 0.25,
+    "XLF": 0.25
+  },
+  "risk_flags": [
+    "capped XLV from 35.0% to 25%",
+    "capped XLE from 26.6% to 25%",
+    "capped XLF from 38.3% to 25%"
+  ],
+  "orders": [],
+  "fills_since_last_run": [],
+  "errors": {}
+}
