@@ -14,7 +14,7 @@ risk:
   max_position_weight: 0.25   # no single symbol above 25% of equity
   max_crypto_weight: 0.30     # all crypto combined
   max_orders_per_day: 10
-  min_trade_value: 50         # skip rebalances smaller than $50
+  min_trade_value: 1000       # skip rebalances under $1,000 (was $50; see reviews/2026-11.md)
   kill_switch_drawdown: 0.25  # go to cash if equity falls 25% below its peak
   peak_reset_date: null       # after a kill switch, a HUMAN sets this (YYYY-MM-DD) to resume trading
 
