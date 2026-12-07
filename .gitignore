@@ -7,3 +7,8 @@ data_cache/
 candidates/*.py
 candidates/*.json
 !candidates/README.md
+
+# Editor and Cloudflare local state
+.vscode/
+.wrangler/
+.cloudflare/
