@@ -1,11 +1,12 @@
 name: daily-run
 
 # Started daily at 21:30 UTC (after the US close; crypto-only on weekends/holidays) by the
-# Cloudflare Worker in scheduler/. GitHub's own cron (3-5 hours late) stays as a BACKUP until
-# the Worker has proven itself; a scheduled run skips itself if today's run is already logged.
+# Cloudflare Worker in scheduler/. GitHub's own backup cron was removed 2026-12-07 with the
+# human's OK, after the Worker started every run on time since 2026-11-04. To restore it, re-add:
+#   schedule:
+#     - cron: "30 21 * * *"
+# A scheduled run then skips itself via moola.backup_guard if the Worker's run already happened.
 on:
-  schedule:
-    - cron: "30 21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
