@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-08",
+  "run_time_utc": "2026-12-08T21:31:09.309861+00:00",
+  "dry_run": false,
+  "strategy_version": "v2",
+  "strategy_params": {
+    "stock_momentum_windows": [
+      63,
+      126
+    ],
+    "crypto_momentum_windows": [
+      90,
+      180
+    ],
+    "stock_sma": 200,
+    "crypto_sma": 100,
+    "vol_window": 60,
+    "top_n": 4,
+    "rank_buffer": 2
+  },
+  "git_sha": "149b34eba10d8710906445651ff7117ea9ce3880",
+  "stock_session": true,
+  "account": {
+    "equity": 97749.57,
+    "cash": 24469.79,
+    "last_equity": 97643.09628525819,
+    "buying_power": 303062.54
+  },
+  "peak_equity": 100925.72,
+  "positions": [
+    {
+      "symbol": "XLE",
+      "qty": 389.39037148,
+      "market_value": 24391.41287,
+      "avg_entry_price": 59.854672,
+      "current_price": 62.64,
+      "unrealized_pl": 1084.579905,
+      "unrealized_plpc": 0.04653
+    },
+    {
+      "symbol": "XLF",
+      "qty": 433.315828656,
+      "market_value": 24426.013261,
+      "avg_entry_price": 55.419511,
+      "current_price": 56.37,
+      "unrealized_pl": 411.861928,
+      "unrealized_plpc": 0.01715
+    },
+    {
+      "symbol": "XLV",
+      "qty": 132.007589347,
+      "market_value": 24462.352783,
+      "avg_entry_price": 185.182423,
+      "current_price": 185.3102,
+      "unrealized_pl": 16.867533,
+      "unrealized_plpc": 0.00069
+    }
+  ],
+  "data": {
+    "macro": {
+      "vix": 23.26,
+      "us10y": 5.01,
+      "curve_2s10s": 0.22
+    },
+    "crypto_fear_greed": 7,
+    "news": {
+      "SPY": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "QQQ": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "IWM": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "EFA": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "TLT": {
+        "count": 1,
+        "sentiment": 0.494,
+        "headlines": [
+          {
+            "headline": "Theralase Technologies Completes Main Phase of GLP Toxicology Study for Rutherrin\u00ae",
+            "source": "fiscal.ai",
+            "created_at": "2026-12-08T14:03:44Z",
+            "sentiment": 0.494
+          }
+        ]
+      },
+      "GLD": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLK": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLE": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLF": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "XLV": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "BTC/USD": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      },
+      "ETH/USD": {
+        "count": 0,
+        "sentiment": null,
+        "headlines": []
+      }
+    },
+    "last_close": {
+      "EFA": 101.55,
+      "GLD": 344.61,
+      "IWM": 270.49,
+      "QQQ": 649.73,
+      "SPY": 724.36,
+      "TLT": 80.38,
+      "XLE": 62.66,
+      "XLF": 56.37,
+      "XLK": 159.55,
+      "XLV": 185.1,
+      "BTC/USD": 47402.63,
+      "ETH/USD": 1441.8715
+    }
+  },
+  "indicators": {
+    "BTC/USD": {
+      "close": 47402.63,
+      "momentum": -0.3122,
+      "sma": 74919.6543,
+      "above_sma": false,
+      "vol": 0.6193
+    },
+    "EFA": {
+      "close": 101.55,
+      "momentum": -0.0223,
+      "sma": 102.5996,
+      "above_sma": false,
+      "vol": 0.169
+    },
+    "ETH/USD": {
+      "close": 1441.8715,
+      "momentum": -0.265,
+      "sma": 2260.2052,
+      "above_sma": false,
+      "vol": 0.636
+    },
+    "GLD": {
+      "close": 344.61,
+      "momentum": -0.1319,
+      "sma": 398.9126,
+      "above_sma": false,
+      "vol": 0.2555
+    },
+    "IWM": {
+      "close": 270.49,
+      "momentum": -0.0566,
+      "sma": 279.2477,
+      "above_sma": false,
+      "vol": 0.2092
+    },
+    "QQQ": {
+      "close": 649.73,
+      "momentum": -0.0861,
+      "sma": 684.7727,
+      "above_sma": false,
+      "vol": 0.3221
+    },
+    "SPY": {
+      "close": 724.36,
+      "momentum": -0.0299,
+      "sma": 732.8391,
+      "above_sma": false,
+      "vol": 0.2031
+    },
+    "TLT": {
+      "close": 80.38,
+      "momentum": -0.0187,
+      "sma": 82.0223,
+      "above_sma": false,
+      "vol": 0.1159
+    },
+    "XLE": {
+      "close": 62.66,
+      "momentum": 0.0357,
+      "sma": 59.7092,
+      "above_sma": true,
+      "vol": 0.2512
+    },
+    "XLF": {
+      "close": 56.37,
+      "momentum": 0.0368,
+      "sma": 54.0038,
+      "above_sma": true,
+      "vol": 0.1741
+    },
+    "XLK": {
+      "close": 159.55,
+      "momentum": -0.1325,
+      "sma": 172.1777,
+      "above_sma": false,
+      "vol": 0.4088
+    },
+    "XLV": {
+      "close": 185.1,
+      "momentum": 0.1614,
+      "sma": 161.5781,
+      "above_sma": true,
+      "vol": 0.1894
+    }
+  },
+  "rationale": {
+    "BTC/USD": "out: below moving average",
+    "EFA": "out: below moving average",
+    "ETH/USD": "out: below moving average",
+    "GLD": "out: below moving average",
+    "IWM": "out: below moving average",
+    "QQQ": "out: below moving average",
+    "SPY": "out: below moving average",
+    "TLT": "out: below moving average",
+    "XLK": "out: below moving average",
+    "XLV": "in: momentum rank 1, weight 35.2%",
+    "XLF": "in: momentum rank 2, weight 38.3%",
+    "XLE": "in: momentum rank 3, weight 26.5%"
+  },
+  "raw_targets": {
+    "XLV": 0.3518525654510088,
+    "XLF": 0.3828033597178343,
+    "XLE": 0.2653440748311569
+  },
+  "final_targets": {
+    "XLV": 0.25,
+    "XLF": 0.25,
+    "XLE": 0.25
+  },
+  "risk_flags": [
+    "capped XLV from 35.2% to 25%",
+    "capped XLF from 38.3% to 25%",
+    "capped XLE from 26.5% to 25%"
+  ],
+  "orders": [],
+  "fills_since_last_run": [],
+  "errors": {}
+}
