@@ -4,3 +4,7 @@
 2026-12-09 11:57:10,089 ET INFO MSFT position closed on Alpaca (server-side stop filled)
 2026-12-09 12:05:11,604 ET INFO order entry MSFT: filled dev -0.99%, rsi 28, r/r 3.0
 2026-12-09 12:45:11,966 ET INFO order handoff MSFT: filled flatten
+2026-12-09 12:45:56,876 ET INFO session afternoon running until 16:00:00 (base unit $10, dry run False)
+2026-12-09 14:25:10,922 ET INFO order entry AAPL: filled dev -0.79%, rsi 27, r/r 3.5
+2026-12-09 15:50:12,023 ET INFO order eodflat AAPL: filled flatten
+2026-12-09 16:00:10,104 ET INFO end of day: P&L $0.0100 raw, $-0.0500 after est. fees, 3 round trips

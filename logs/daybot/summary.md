@@ -1,23 +1,24 @@
 # Day-trader summary
 
-_Generated 2026-12-08 16:00 ET by `daybot.report`._
+_Generated 2026-12-09 16:00 ET by `daybot.report`._
 
 - **Base unit:** $10 (ladder [10, 25, 50, 100, 250, 500, 1000])
-- **Positive-day streak:** 0/20; level P&L $-0.10
+- **Positive-day streak:** 0/20; level P&L $-0.15
 - **Kill switch:** not triggered
 
 ## Totals (after estimated fees)
 
-- **Total P&L:** $-0.10 over 7 sessions (3 with trades)
-- **Trades:** 5, win rate 0%, avg win $0.000, avg loss $-0.019, profit factor 0.00
-- **Max drawdown:** $-0.10; best day $0.00, worst day $-0.08
+- **Total P&L:** $-0.15 over 8 sessions (4 with trades)
+- **Trades:** 8, win rate 0%, avg win $0.000, avg loss $-0.019, profit factor 0.00
+- **Max drawdown:** $-0.15; best day $0.00, worst day $-0.08
 - **Days stopped at profit ceiling / loss limit:** 0 / 0
-- **Raw paper P&L (no fees):** $0.00; estimated fees $0.10
+- **Raw paper P&L (no fees):** $0.01; estimated fees $0.16
 
 ## Recent days
 
 | date | P&L after fees | raw P&L | % of base | trades | wins | stop | base after | streak | events |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | $-0.050 | $0.010 | -0.50% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-08 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
 | 2026-12-07 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
 | 2026-12-04 | $-0.080 | $-0.020 | -0.80% | 3 | 0 | - | $10 | 0 | - |
@@ -30,6 +31,9 @@ _Generated 2026-12-08 16:00 ET by `daybot.report`._
 
 | date | symbol | entry | exit | qty | raw P&L | est. fees | P&L after fees | exit reason |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | AAPL | 348.84 | 350.95 | 0.00714 | $0.0151 | $0.02 | $-0.0049 | eodflat |
+| 2026-12-09 | MSFT | 458.06 | 458.22 | 0.00544 | $0.0008 | $0.02 | $-0.0192 | handoff |
+| 2026-12-09 | MSFT | 460.70 | 458.28 | 0.00540 | $-0.0130 | $0.02 | $-0.0330 | stop |
 | 2026-12-04 | MSFT | 448.34 | 447.16 | 0.00555 | $-0.0066 | $0.02 | $-0.0266 | stop |
 | 2026-12-04 | MSFT | 452.47 | 450.86 | 0.00550 | $-0.0089 | $0.02 | $-0.0289 | handoff |
 | 2026-12-04 | AMZN | 252.99 | 253.12 | 0.00984 | $0.0014 | $0.02 | $-0.0186 | handoff |
