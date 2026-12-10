@@ -1,0 +1,4 @@
+2026-12-10 09:36:28,252 ET INFO waiting until 09:45:00
+2026-12-10 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
+2026-12-10 11:55:11,657 ET INFO order entry MSFT: filled dev -1.31%, rsi 26, r/r 3.3
+2026-12-10 12:29:10,126 ET INFO MSFT position closed on Alpaca (server-side stop filled)

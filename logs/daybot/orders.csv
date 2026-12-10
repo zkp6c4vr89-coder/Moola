@@ -16,3 +16,4 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-09T12:45:11-05:00,handoff,MSFT,db-handoff-MSFT-20261209124510,filled,0.005435921,458.216,,,,flatten,
 2026-12-09T14:25:10-05:00,entry,AAPL,db-entry-AAPL-20261209142510,filled,0.007137901,348.842,2.5,347.98,351.56,"dev -0.79%, rsi 27, r/r 3.5",
 2026-12-09T15:50:12-05:00,eodflat,AAPL,db-eodflat-AAPL-20261209155010,filled,0.007137901,350.952,,,,flatten,
+2026-12-10T11:55:11-05:00,entry,MSFT,db-entry-MSFT-20261210115511,filled,0.005543064,449.21,2.5,447.47,455.25,"dev -1.31%, rsi 26, r/r 3.3",
