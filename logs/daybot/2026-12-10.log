@@ -2,3 +2,9 @@
 2026-12-10 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
 2026-12-10 11:55:11,657 ET INFO order entry MSFT: filled dev -1.31%, rsi 26, r/r 3.3
 2026-12-10 12:29:10,126 ET INFO MSFT position closed on Alpaca (server-side stop filled)
+2026-12-10 12:45:52,517 ET INFO session afternoon running until 16:00:00 (base unit $10, dry run False)
+2026-12-10 13:05:10,735 ET INFO order entry MSFT: filled dev -1.72%, rsi 19, r/r 5.4
+2026-12-10 13:43:10,104 ET INFO MSFT position closed on Alpaca (server-side stop filled)
+2026-12-10 13:50:11,520 ET INFO order entry MSFT: filled dev -1.66%, rsi 24, r/r 5.4
+2026-12-10 14:55:10,060 ET INFO MSFT position closed on Alpaca (server-side stop filled)
+2026-12-10 16:00:10,092 ET INFO end of day: P&L $-0.0300 raw, $-0.0900 after est. fees, 3 round trips
