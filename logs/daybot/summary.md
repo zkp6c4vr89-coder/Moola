@@ -1,23 +1,24 @@
 # Day-trader summary
 
-_Generated 2026-12-10 16:00 ET by `daybot.report`._
+_Generated 2026-12-11 16:00 ET by `daybot.report`._
 
 - **Base unit:** $10 (ladder [10, 25, 50, 100, 250, 500, 1000])
-- **Positive-day streak:** 0/20; level P&L $-0.24
+- **Positive-day streak:** 0/20; level P&L $-0.25
 - **Kill switch:** not triggered
 
 ## Totals (after estimated fees)
 
-- **Total P&L:** $-0.24 over 9 sessions (5 with trades)
-- **Trades:** 11, win rate 0%, avg win $0.000, avg loss $-0.022, profit factor 0.00
-- **Max drawdown:** $-0.24; best day $0.00, worst day $-0.09
+- **Total P&L:** $-0.25 over 10 sessions (6 with trades)
+- **Trades:** 12, win rate 0%, avg win $0.000, avg loss $-0.021, profit factor 0.00
+- **Max drawdown:** $-0.25; best day $0.00, worst day $-0.09
 - **Days stopped at profit ceiling / loss limit:** 0 / 0
-- **Raw paper P&L (no fees):** $-0.02; estimated fees $0.22
+- **Raw paper P&L (no fees):** $-0.01; estimated fees $0.24
 
 ## Recent days
 
 | date | P&L after fees | raw P&L | % of base | trades | wins | stop | base after | streak | events |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | $-0.010 | $0.010 | -0.10% | 1 | 0 | - | $10 | 0 | - |
 | 2026-12-10 | $-0.090 | $-0.030 | -0.90% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-09 | $-0.050 | $0.010 | -0.50% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-08 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
@@ -32,6 +33,7 @@ _Generated 2026-12-10 16:00 ET by `daybot.report`._
 
 | date | symbol | entry | exit | qty | raw P&L | est. fees | P&L after fees | exit reason |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | AAPL | 338.69 | 340.72 | 0.00735 | $0.0149 | $0.02 | $-0.0051 | tp |
 | 2026-12-10 | MSFT | 443.72 | 441.93 | 0.00561 | $-0.0101 | $0.02 | $-0.0301 | stop |
 | 2026-12-10 | MSFT | 444.67 | 443.07 | 0.00560 | $-0.0090 | $0.02 | $-0.0290 | stop |
 | 2026-12-10 | MSFT | 449.21 | 447.48 | 0.00554 | $-0.0096 | $0.02 | $-0.0296 | stop |
