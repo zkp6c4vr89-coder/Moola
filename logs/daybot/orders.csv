@@ -19,3 +19,5 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-10T11:55:11-05:00,entry,MSFT,db-entry-MSFT-20261210115511,filled,0.005543064,449.21,2.5,447.47,455.25,"dev -1.31%, rsi 26, r/r 3.3",
 2026-12-10T13:05:10-05:00,entry,MSFT,db-entry-MSFT-20261210130510,filled,0.005599708,444.666,2.5,443.08,452.33,"dev -1.72%, rsi 19, r/r 5.4",
 2026-12-10T13:50:11-05:00,entry,MSFT,db-entry-MSFT-20261210135011,filled,0.005611621,443.722,2.5,441.93,450.77,"dev -1.66%, rsi 24, r/r 5.4",
+2026-12-11T10:20:11-05:00,entry,AAPL,db-entry-AAPL-20261211102011,filled,0.007351855,338.69,2.5,337.33,340.58,"dev -0.59%, rsi 28, r/r 1.6",
+2026-12-11T11:23:11-05:00,tp,AAPL,db-tp-AAPL-20261211112311,filled,0.007351855,340.72,,,,trigger price 340.74,
