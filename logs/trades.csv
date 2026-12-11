@@ -71,3 +71,5 @@ date,symbol,side,notional,close_all,decision_price,reason,strategy_version,order
 2026-12-04,XLV,sell,322.82,False,185.38,rebalance to 25.0%,v2,e05de61b-815b-4ef8-b619-0c09581ec8e4,accepted,
 2026-12-04,XLF,buy,166.31,False,56.45,rebalance to 25.0%,v2,9e50e811-c0bd-4f8d-bdb3-647b29dbd761,accepted,
 2026-12-04,XLE,buy,78.77,False,62.91,rebalance to 25.0%,v2,7946e99b-a7eb-4451-87eb-9be4f2c63fa1,accepted,
+2026-12-11,XLF,sell,23576.714237,True,54.31,exit: no longer a target,v2,b328f0d2-fcff-4328-b252-5fedce06f9f5,accepted,
+2026-12-11,XLE,sell,22942.880688,True,58.82,exit: no longer a target,v2,828ba08a-780b-46dd-ba78-a65d45f494ec,accepted,
