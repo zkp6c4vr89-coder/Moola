@@ -24,3 +24,7 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-14T11:40:12-05:00,entry,AAPL,db-entry-AAPL-20261214114012,filled,0.007417071,335.712,2.5,334.58,338.27,"dev -0.77%, rsi 28, r/r 2.4",
 2026-12-14T11:55:11-05:00,entry,AAPL,db-entry-AAPL-20261214115511,filled,0.007461434,333.716,2.5,332.57,337.87,"dev -1.21%, rsi 23, r/r 3.4",
 2026-12-14T12:00:14-05:00,entry,SPY,db-entry-SPY-20261214120013,filled,0.00353852,703.684,2.5,701.83,708.13,"dev -0.65%, rsi 28, r/r 2.8",
+2026-12-15T10:20:12-05:00,entry,NVDA,db-entry-NVDA-20261215102011,filled,0.020633421,120.678,2.5,119.45,122.34,"dev -1.48%, rsi 18, r/r 1.7",
+2026-12-15T12:25:11-05:00,entry,MSFT,db-entry-MSFT-20261215122511,filled,0.00586907,424.258,2.5,422.72,429.9,"dev -1.33%, rsi 29, r/r 3.9",
+2026-12-15T12:45:12-05:00,handoff,MSFT,db-handoff-MSFT-20261215124510,filled,0.00586907,423.652,,,,flatten,
+2026-12-15T12:45:12-05:00,handoff,NVDA,db-handoff-NVDA-20261215124510,filled,0.020633421,120.874,,,,flatten,
