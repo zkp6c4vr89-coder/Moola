@@ -1,23 +1,24 @@
 # Day-trader summary
 
-_Generated 2026-12-14 16:00 ET by `daybot.report`._
+_Generated 2026-12-15 16:00 ET by `daybot.report`._
 
 - **Base unit:** $10 (ladder [10, 25, 50, 100, 250, 500, 1000])
-- **Positive-day streak:** 0/20; level P&L $-0.34
+- **Positive-day streak:** 0/20; level P&L $-0.41
 - **Kill switch:** not triggered
 
 ## Totals (after estimated fees)
 
-- **Total P&L:** $-0.34 over 11 sessions (7 with trades)
-- **Trades:** 15, win rate 0%, avg win $0.000, avg loss $-0.022, profit factor 0.00
-- **Max drawdown:** $-0.34; best day $0.00, worst day $-0.09
+- **Total P&L:** $-0.41 over 12 sessions (8 with trades)
+- **Trades:** 18, win rate 0%, avg win $0.000, avg loss $-0.022, profit factor 0.00
+- **Max drawdown:** $-0.41; best day $0.00, worst day $-0.09
 - **Days stopped at profit ceiling / loss limit:** 0 / 0
-- **Raw paper P&L (no fees):** $-0.04; estimated fees $0.30
+- **Raw paper P&L (no fees):** $-0.05; estimated fees $0.36
 
 ## Recent days
 
 | date | P&L after fees | raw P&L | % of base | trades | wins | stop | base after | streak | events |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | $-0.070 | $-0.010 | -0.70% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-14 | $-0.090 | $-0.030 | -0.90% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-11 | $-0.010 | $0.010 | -0.10% | 1 | 0 | - | $10 | 0 | - |
 | 2026-12-10 | $-0.090 | $-0.030 | -0.90% | 3 | 0 | - | $10 | 0 | - |
@@ -34,6 +35,9 @@ _Generated 2026-12-14 16:00 ET by `daybot.report`._
 
 | date | symbol | entry | exit | qty | raw P&L | est. fees | P&L after fees | exit reason |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | MSFT | 423.43 | 422.22 | 0.00588 | $-0.0071 | $0.02 | $-0.0271 | stop |
+| 2026-12-15 | NVDA | 120.68 | 120.87 | 0.02063 | $0.0040 | $0.02 | $-0.0160 | handoff |
+| 2026-12-15 | MSFT | 424.26 | 423.65 | 0.00587 | $-0.0036 | $0.02 | $-0.0236 | handoff |
 | 2026-12-14 | AAPL | 333.72 | 332.58 | 0.00746 | $-0.0085 | $0.02 | $-0.0285 | stop |
 | 2026-12-14 | SPY | 703.68 | 701.81 | 0.00354 | $-0.0066 | $0.02 | $-0.0266 | stop |
 | 2026-12-14 | AAPL | 335.71 | 334.58 | 0.00742 | $-0.0084 | $0.02 | $-0.0284 | stop |
@@ -46,8 +50,5 @@ _Generated 2026-12-14 16:00 ET by `daybot.report`._
 | 2026-12-09 | MSFT | 460.70 | 458.28 | 0.00540 | $-0.0130 | $0.02 | $-0.0330 | stop |
 | 2026-12-04 | MSFT | 448.34 | 447.16 | 0.00555 | $-0.0066 | $0.02 | $-0.0266 | stop |
 | 2026-12-04 | MSFT | 452.47 | 450.86 | 0.00550 | $-0.0089 | $0.02 | $-0.0289 | handoff |
-| 2026-12-04 | AMZN | 252.99 | 253.12 | 0.00984 | $0.0014 | $0.02 | $-0.0186 | handoff |
-| 2026-12-03 | AAPL | 345.14 | 346.40 | 0.00721 | $0.0091 | $0.02 | $-0.0109 | tp |
-| 2026-11-30 | AAPL | 352.68 | 353.74 | 0.00706 | $0.0075 | $0.02 | $-0.0125 | handoff |
 
 _Fees are estimated (SEC + FINRA TAF, each rounded up to the cent) because paper charges none. The scaling ladder counts fee-adjusted P&L only._
