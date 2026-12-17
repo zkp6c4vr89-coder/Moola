@@ -1,6 +1,6 @@
 # Day-trader summary
 
-_Generated 2026-12-16 16:00 ET by `daybot.report`._
+_Generated 2026-12-17 16:00 ET by `daybot.report`._
 
 - **Base unit:** $10 (ladder [10, 25, 50, 100, 250, 500, 1000])
 - **Positive-day streak:** 0/20; level P&L $-0.41
@@ -8,7 +8,7 @@ _Generated 2026-12-16 16:00 ET by `daybot.report`._
 
 ## Totals (after estimated fees)
 
-- **Total P&L:** $-0.41 over 13 sessions (8 with trades)
+- **Total P&L:** $-0.41 over 14 sessions (8 with trades)
 - **Trades:** 18, win rate 0%, avg win $0.000, avg loss $-0.022, profit factor 0.00
 - **Max drawdown:** $-0.41; best day $0.00, worst day $-0.09
 - **Days stopped at profit ceiling / loss limit:** 0 / 0
@@ -18,6 +18,7 @@ _Generated 2026-12-16 16:00 ET by `daybot.report`._
 
 | date | P&L after fees | raw P&L | % of base | trades | wins | stop | base after | streak | events |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
 | 2026-12-16 | $0.000 | $0.000 | 0.00% | 0 | 0 | - | $10 | 0 | - |
 | 2026-12-15 | $-0.070 | $-0.010 | -0.70% | 3 | 0 | - | $10 | 0 | - |
 | 2026-12-14 | $-0.090 | $-0.030 | -0.90% | 3 | 0 | - | $10 | 0 | - |
