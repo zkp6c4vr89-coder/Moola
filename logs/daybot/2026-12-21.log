@@ -1,2 +1,6 @@
 2026-12-21 09:36:22,550 ET INFO waiting until 09:45:00
 2026-12-21 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
+2026-12-21 12:45:58,227 ET INFO session afternoon running until 16:00:00 (base unit $10, dry run False)
+2026-12-21 14:55:11,246 ET INFO order entry MSFT: filled dev -0.88%, rsi 30, r/r 5.7
+2026-12-21 15:50:12,591 ET INFO order eodflat MSFT: filled flatten
+2026-12-21 16:00:10,370 ET INFO end of day: P&L $0.0000 raw, $-0.0200 after est. fees, 1 round trips
