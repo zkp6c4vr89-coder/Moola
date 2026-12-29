@@ -31,3 +31,5 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-15T12:45:45-05:00,entry,MSFT,db-entry-MSFT-20261215124544,filled,0.005880519,423.432,2.5,422.23,429.27,"dev -1.33%, rsi 28, r/r 4.4",
 2026-12-21T14:55:11-05:00,entry,MSFT,db-entry-MSFT-20261221145510,filled,0.005431202,458.462,2.5,457.8,462.6,"dev -0.88%, rsi 30, r/r 5.7",
 2026-12-21T15:50:12-05:00,eodflat,MSFT,db-eodflat-MSFT-20261221155010,filled,0.005431202,458.62,,,,flatten,
+2026-12-29T12:15:10-05:00,entry,NVDA,db-entry-NVDA-20261229121510,filled,0.017774541,140.088,2.5,139.65,141.51,"dev -0.97%, rsi 30, r/r 2.8",
+2026-12-29T12:45:11-05:00,handoff,NVDA,db-handoff-NVDA-20261229124510,filled,0.017774541,140.302,,,,flatten,

@@ -1,0 +1,4 @@
+2026-12-29 09:36:32,714 ET INFO waiting until 09:45:00
+2026-12-29 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
+2026-12-29 12:15:10,293 ET INFO order entry NVDA: filled dev -0.97%, rsi 30, r/r 2.8
+2026-12-29 12:45:11,061 ET INFO order handoff NVDA: filled flatten
