@@ -2,3 +2,5 @@
 2026-12-29 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
 2026-12-29 12:15:10,293 ET INFO order entry NVDA: filled dev -0.97%, rsi 30, r/r 2.8
 2026-12-29 12:45:11,061 ET INFO order handoff NVDA: filled flatten
+2026-12-29 12:45:56,442 ET INFO session afternoon running until 16:00:00 (base unit $10, dry run False)
+2026-12-29 16:00:10,045 ET INFO end of day: P&L $0.0000 raw, $-0.0200 after est. fees, 1 round trips
