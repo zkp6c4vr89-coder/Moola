@@ -35,3 +35,5 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-29T12:45:11-05:00,handoff,NVDA,db-handoff-NVDA-20261229124510,filled,0.017774541,140.302,,,,flatten,
 2026-12-30T09:45:00-05:00,entry,NVDA,db-entry-NVDA-20261230094500,filled,0.018118842,137.426,2.5,136.77,138.08,"dev -0.48%, rsi 22, r/r 1.0",
 2026-12-30T09:48:11-05:00,tp,NVDA,db-tp-NVDA-20261230094811,filled,0.018118842,138.164,,,,trigger price 138.17,
+2026-12-30T13:05:11-05:00,entry,SPY,db-entry-SPY-20261230130511,filled,0.003409576,730.296,2.5,729.49,733.29,"dev -0.42%, rsi 26, r/r 4.2",
+2026-12-30T13:20:11-05:00,entry,AMZN,db-entry-AMZN-20261230132011,filled,0.009178234,271.294,2.5,270.81,273.57,"dev -0.81%, rsi 24, r/r 4.1",
