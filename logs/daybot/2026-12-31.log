@@ -4,3 +4,8 @@
 2026-12-31 11:35:10,362 ET INFO order entry SPY: filled dev -0.43%, rsi 27, r/r 2.5
 2026-12-31 11:52:10,025 ET INFO QQQ position closed on Alpaca (server-side stop filled)
 2026-12-31 12:35:10,038 ET INFO SPY position closed on Alpaca (server-side stop filled)
+2026-12-31 12:45:48,924 ET INFO session afternoon running until 16:00:00 (base unit $10, dry run False)
+2026-12-31 12:50:10,216 ET INFO order skip MSFT: None spread 73.7 bps > 25
+2026-12-31 12:55:10,298 ET INFO order entry SPY: filled dev -0.55%, rsi 28, r/r 3.9
+2026-12-31 15:18:11,094 ET INFO order tp SPY: filled trigger price 723.53
+2026-12-31 16:00:10,038 ET INFO end of day: P&L $0.0100 raw, $-0.0500 after est. fees, 3 round trips

@@ -39,3 +39,6 @@ time,kind,symbol,client_order_id,status,filled_qty,filled_avg_price,notional,sto
 2026-12-30T13:20:11-05:00,entry,AMZN,db-entry-AMZN-20261230132011,filled,0.009178234,271.294,2.5,270.81,273.57,"dev -0.81%, rsi 24, r/r 4.1",
 2026-12-31T11:20:10-05:00,entry,QQQ,db-entry-QQQ-20261231112010,filled,0.003770681,660.358,2.5,658.99,664.41,"dev -0.60%, rsi 29, r/r 2.7",
 2026-12-31T11:35:10-05:00,entry,SPY,db-entry-SPY-20261231113510,filled,0.003452071,721.306,2.5,720.09,724.43,"dev -0.43%, rsi 27, r/r 2.5",
+2026-12-31T12:50:10-05:00,skip,MSFT,,,,,,,,spread 73.7 bps > 25,
+2026-12-31T12:55:10-05:00,entry,SPY,db-entry-SPY-20261231125510,filled,0.003462642,719.104,2.5,718.07,723.1,"dev -0.55%, rsi 28, r/r 3.9",
+2026-12-31T15:18:11-05:00,tp,SPY,db-tp-SPY-20261231151811,filled,0.003462642,723.502,,,,trigger price 723.53,
