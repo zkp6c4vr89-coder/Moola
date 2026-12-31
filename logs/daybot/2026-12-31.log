@@ -1,0 +1,6 @@
+2026-12-31 09:36:27,903 ET INFO waiting until 09:45:00
+2026-12-31 09:45:00,000 ET INFO session morning running until 12:45:00 (base unit $10, dry run False)
+2026-12-31 11:20:10,352 ET INFO order entry QQQ: filled dev -0.60%, rsi 29, r/r 2.7
+2026-12-31 11:35:10,362 ET INFO order entry SPY: filled dev -0.43%, rsi 27, r/r 2.5
+2026-12-31 11:52:10,025 ET INFO QQQ position closed on Alpaca (server-side stop filled)
+2026-12-31 12:35:10,038 ET INFO SPY position closed on Alpaca (server-side stop filled)
